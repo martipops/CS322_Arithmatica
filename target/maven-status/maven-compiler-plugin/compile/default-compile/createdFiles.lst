@@ -1,0 +1,8 @@
+compiler/Parser.class
+compiler/Lexer.class
+compiler/Statement$Kind.class
+compiler/CodeGenerator.class
+compiler/Token.class
+compiler/Statement.class
+compiler/Compiler.class
+compiler/CodeGenerator$1.class

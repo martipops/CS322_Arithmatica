@@ -1,0 +1,10 @@
+INT X;
+INT Y;
+INT Z;
+X = 5;
+X = 5*X;
+Y= 10 + 5;
+Z= 25;
+IF Z >= X THEN PRINT Z;
+IF Y>=X THEN PRINT Y;
+PRINT 1.1115;
